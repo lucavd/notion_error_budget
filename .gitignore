@@ -1,0 +1,22 @@
+# Participant data and everything derived from them: never in this repository
+data/
+figures/
+*.rds
+*.rda
+*.RData
+*.xlsx
+*.xls
+*.csv
+*.zip
+verify/*.json
+
+# R, renv, Python and system files
+.Rhistory
+.Ruserdata
+.Rproj.user/
+*.Rproj
+renv/library/
+renv/staging/
+__pycache__/
+.DS_Store
+.Renviron
